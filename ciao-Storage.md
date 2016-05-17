@@ -12,6 +12,7 @@ Initial implementation will utilize ceph.  ISCSI will be supported later.
 
 # flows
 1. Attach pre-created volume at launch
+
 ### Controller
 * verify perm
 * Get URI
