@@ -34,4 +34,9 @@ Can github pull requests be automatically assigned somehow?
 
 If it’s your own code for your own component and you’re the master gatekeeper, it’d be best if the other gatekeeper reviewed and merged it.
 
+# Merge checklist
 
+In order for a pull request to be merged, all the status checks must pass.  In addition, the following manual checks should be made.
+
+1. All the patches have a SOB (we could automate this and make it a travis check if we wanted to)
+2. The patches were reviewed by the component owner at least
