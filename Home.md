@@ -40,3 +40,5 @@ In order for a pull request to be merged, all the status checks must pass.  In a
 
 1. All the patches have a SOB (we could automate this and make it a travis check if we wanted to)
 2. The patches were reviewed by the component owner at least
+3. Did the change introduce any new 3rd party dependencies?  If so, verify that the license is compatible.
+4. Does the pull request require any documentation changes either for architecture or usage?
