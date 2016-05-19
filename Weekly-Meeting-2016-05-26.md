@@ -4,3 +4,4 @@
  * scrub
  * update/assign
 * QA (10 minutes): discuss [[QA]] proposal
+* Single Machine Setup (5 minutes): status check.  Misc. enhancements across launcher/scheduler/ssntp/etc. to enable this have merged lately.
