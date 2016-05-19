@@ -1,5 +1,6 @@
 **[[Meetings]]**
-* [[Weekly-Meeting-2016-05-19]]
+* [[Meetings|weekly-meetings]]
+* [[Meetings|other-meetings]]
 
 **Development**
 * [[Release Process]]
