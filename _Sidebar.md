@@ -1,6 +1,6 @@
 **[[Meetings]]**
-* (Weekly Meetings)[[Meetings#weeklymeetings]]
-* (Other Meetings)[[Meetings#othermeetings]]
+* [Meetings]([[Meetings#weeklymeetings]])
+* [Other Meetings]([[Meetings#othermeetings]])
 
 **Development**
 * [[Release Process]]
