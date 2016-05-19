@@ -5,4 +5,4 @@
 * QA: Functional testing
 * Single Machine Setup: Status
 
-## IRC logs
+## Minutes
