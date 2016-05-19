@@ -1,8 +1,8 @@
 **Meetings**
-[[2016-05-19]]
+* [[2016-05-19]]
 
 **Development**
-[[Release Process]]
+* [[Release Process]]
 
 **Architecture**
-[[Storage]]
+* [[Storage]]
