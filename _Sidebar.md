@@ -1,5 +1,5 @@
 **[[Meetings]]**
-* [Meetings]([[Meetings#weeklymeetings]])
+* [Weekly Meetings]([[Meetings#weeklymeetings]])
 * [Other Meetings]([[Meetings#othermeetings]])
 
 **Development**
