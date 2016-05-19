@@ -1,3 +1,5 @@
+# Agenda
+
 * opens (5 minutes)
 * bugs (10 minutes): pre-seed a list of new or priority up/down candidates into the agenda for meeting focus
  * prioritize
@@ -9,3 +11,5 @@
  * gatekeeping
  * changelog/NEWS edits
 * Single Machine Setup (5 minutes): status check.  Misc. enhancements across launcher/scheduler/ssntp/etc. to enable this have merged lately.
+
+# Minutes
