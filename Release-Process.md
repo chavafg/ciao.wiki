@@ -1,5 +1,3 @@
-Welcome to the ciao wiki!
-
 This page documents our development and release flows. It is WIP - and contains loose notes to begin formalizing how we will work.
 
 # Release Process
