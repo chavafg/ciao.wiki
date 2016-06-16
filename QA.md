@@ -31,6 +31,10 @@ CLI
 * List created instances per tenant
 * List created instances per compute node
 
+Cleanup 
+* Verify instances are gone (VMs and containers)
+* Verify ciao instance's DB is cleaned. 
+
 The result of the tests should be documented in the release notes of each CIAO version. 
 If a test fails, the release process will not continue and a github issue should be opened to track the failure. 
 Tests may change as new features, fixes or changes are added to the CIAO project.
